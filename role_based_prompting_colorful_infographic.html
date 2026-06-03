@@ -1,0 +1,189 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+.poster{width:100%;background:#1a0a3c;border-radius:20px;overflow:hidden;font-family:sans-serif;padding:0 0 32px}
+.top-bar{background:#FF6B35;padding:8px 24px;font-size:11px;font-weight:600;color:#fff;letter-spacing:1px;text-align:center}
+.hero{background:#2D1B69;padding:28px 28px 24px;text-align:center;position:relative;overflow:hidden}
+.hero-circles{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none}
+.h-tag{display:inline-block;background:#FF6B35;color:#fff;font-size:11px;font-weight:600;padding:4px 14px;border-radius:20px;margin-bottom:12px;letter-spacing:.5px}
+.hero h1{font-size:32px;font-weight:800;color:#fff;line-height:1.1;margin-bottom:6px}
+.hero h1 span{color:#FFD93D}
+.hero-sub{font-size:13px;color:#B8A4E8;margin-top:4px}
+.blobs{display:flex;justify-content:center;gap:8px;margin-top:16px}
+.blob{padding:5px 14px;border-radius:20px;font-size:11px;font-weight:600}
+.sec{padding:20px 24px 0}
+.sec-head{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.sec-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+.sec-title{font-size:11px;font-weight:700;letter-spacing:1px;color:#B8A4E8;text-transform:uppercase}
+.tri-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.tri-card{border-radius:14px;padding:14px 12px;text-align:center}
+.tri-icon{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-size:18px}
+.tri-card h3{font-size:13px;font-weight:700;margin-bottom:5px}
+.tri-card p{font-size:11px;line-height:1.55;opacity:.85}
+.cmp-grid{display:grid;grid-template-columns:1fr 36px 1fr;gap:8px;align-items:start}
+.cmp-card{border-radius:14px;padding:14px}
+.cmp-badge{font-size:10px;font-weight:700;padding:3px 10px;border-radius:20px;display:inline-block;margin-bottom:8px;letter-spacing:.4px}
+.cmp-q{font-size:11px;font-style:italic;padding:7px 9px;border-radius:8px;margin-bottom:9px;line-height:1.45}
+.cmp-title{font-size:11px;font-weight:700;margin-bottom:6px}
+.cmp-list{padding-left:14px;font-size:11px;line-height:1.8}
+.vs-pill{width:36px;height:36px;border-radius:50%;background:#FF6B35;color:#fff;font-size:11px;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:40px}
+.persona-row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.p-card{border-radius:14px;padding:12px 8px;text-align:center}
+.p-av{width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-size:16px}
+.p-card h4{font-size:12px;font-weight:700;margin-bottom:3px}
+.p-card p{font-size:10px;line-height:1.4;opacity:.8}
+.ben-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.ben-card{border-radius:14px;padding:14px 12px}
+.ben-num{font-size:26px;font-weight:800;margin-bottom:4px}
+.ben-card h4{font-size:13px;font-weight:700;margin-bottom:5px}
+.ben-card p{font-size:11px;line-height:1.55;opacity:.85}
+.tip-row{margin:20px 24px 0;background:#2D1B69;border:1.5px solid #FF6B35;border-radius:14px;padding:14px 16px;display:flex;gap:10px;align-items:flex-start}
+.tip-icon{color:#FFD93D;font-size:18px;flex-shrink:0;margin-top:1px}
+.tip-row p{font-size:12px;color:#E8D5FF;line-height:1.6}
+.tip-row strong{color:#FFD93D}
+.footer{margin:20px 24px 0;background:#FF6B35;border-radius:12px;padding:12px 16px;text-align:center}
+.footer p{font-size:12px;color:#fff;font-weight:600}
+.footer span{opacity:.8;font-weight:400}
+</style>
+
+<div class="poster">
+
+  <div class="top-bar">ABTalks · 60-Day Claude AI Mastery Challenge</div>
+
+  <div class="hero">
+    <svg class="hero-circles" viewBox="0 0 680 160" preserveAspectRatio="none">
+      <circle cx="60" cy="30" r="50" fill="#FF6B35" opacity=".08"/>
+      <circle cx="620" cy="130" r="70" fill="#FFD93D" opacity=".07"/>
+      <circle cx="340" cy="20" r="90" fill="#6C63FF" opacity=".08"/>
+      <circle cx="100" cy="140" r="40" fill="#4ECDC4" opacity=".1"/>
+      <circle cx="580" cy="20" r="35" fill="#FF6B9D" opacity=".1"/>
+    </svg>
+    <div class="h-tag">Role-Based Prompting</div>
+    <h1>Turn Claude into<br><span>Any Expert You Need</span></h1>
+    <div class="hero-sub">One sentence changes everything about your AI answers</div>
+    <div class="blobs">
+      <div class="blob" style="background:#FF6B35;color:#fff">Developer</div>
+      <div class="blob" style="background:#4ECDC4;color:#1a0a3c">PM</div>
+      <div class="blob" style="background:#FFD93D;color:#1a0a3c">Marketer</div>
+      <div class="blob" style="background:#6C63FF;color:#fff">HR</div>
+      <div class="blob" style="background:#FF6B9D;color:#fff">Founder</div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div class="sec-dot" style="background:#FFD93D"></div><div class="sec-title">What · Why · How it changes quality</div></div>
+    <div class="tri-grid">
+      <div class="tri-card" style="background:#2D1B69">
+        <div class="tri-icon" style="background:#FF6B3520"><i class="ti ti-bulb" style="color:#FF6B35;font-size:18px" aria-hidden="true"></i></div>
+        <h3 style="color:#FFD93D">What it is</h3>
+        <p style="color:#C8B8FF">Assign a role or persona to Claude before asking your question — e.g. "You are a doctor…"</p>
+      </div>
+      <div class="tri-card" style="background:#1B3A4B">
+        <div class="tri-icon" style="background:#4ECDC420"><i class="ti ti-target" style="color:#4ECDC4;font-size:18px" aria-hidden="true"></i></div>
+        <h3 style="color:#4ECDC4">Why it matters</h3>
+        <p style="color:#A8D8E0">Gives Claude context and intent — so answers are sharper, deeper, and actually useful for your situation.</p>
+      </div>
+      <div class="tri-card" style="background:#1B2D1B">
+        <div class="tri-icon" style="background:#6BCB7720"><i class="ti ti-chart-bar" style="color:#6BCB77;font-size:18px" aria-hidden="true"></i></div>
+        <h3 style="color:#6BCB77">How quality shifts</h3>
+        <p style="color:#A8D8B8">Claude thinks like that expert — uses their tone, depth, and structure to give actionable advice.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div class="sec-dot" style="background:#FF6B9D"></div><div class="sec-title">Side-by-side comparison</div></div>
+    <div class="cmp-grid">
+      <div class="cmp-card" style="background:#3D0000">
+        <span class="cmp-badge" style="background:#E24B4A;color:#fff">Without role prompt</span>
+        <div class="cmp-q" style="background:#5a0a0a;color:#FFAAAA">"How can I improve user engagement in my app?"</div>
+        <div class="cmp-title" style="color:#FF8080">Generic answer</div>
+        <ul class="cmp-list" style="color:#FFC0C0">
+          <li>Improve UX</li>
+          <li>Send notifications</li>
+          <li>Offer rewards</li>
+          <li>Listen to feedback</li>
+          <li>Keep it fast</li>
+        </ul>
+        <div style="font-size:10px;color:#FF8080;margin-top:8px;font-style:italic">Obvious. No depth.</div>
+      </div>
+      <div class="vs-pill">VS</div>
+      <div class="cmp-card" style="background:#003320">
+        <span class="cmp-badge" style="background:#639922;color:#fff">With role prompt</span>
+        <div class="cmp-q" style="background:#0a3d1a;color:#AAFFCC">"You are a Product Manager. How can I improve user engagement in my app?"</div>
+        <div class="cmp-title" style="color:#6BCB77">Expert PM answer</div>
+        <ul class="cmp-list" style="color:#B8FFD0">
+          <li>Track DAU/MAU metrics</li>
+          <li>Segment users, find drop-offs</li>
+          <li>Run A/B tests on onboarding</li>
+          <li>Build value-action-reward loops</li>
+          <li>Personalise recommendations</li>
+          <li>Iterate weekly on data</li>
+        </ul>
+        <div style="font-size:10px;color:#6BCB77;margin-top:8px;font-style:italic">Strategic. Actionable. Expert-level.</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div class="sec-dot" style="background:#4ECDC4"></div><div class="sec-title">Same question · Different personas · Different outputs</div></div>
+    <div class="persona-row">
+      <div class="p-card" style="background:#0C2A4A">
+        <div class="p-av" style="background:#1a4a7a"><i class="ti ti-code" style="color:#60B4FF;font-size:17px" aria-hidden="true"></i></div>
+        <h4 style="color:#60B4FF">Developer</h4>
+        <p style="color:#90CCFF">Technical fixes, performance, code structure</p>
+      </div>
+      <div class="p-card" style="background:#0A2D0A">
+        <div class="p-av" style="background:#1a4d1a"><i class="ti ti-briefcase" style="color:#6BCB77;font-size:17px" aria-hidden="true"></i></div>
+        <h4 style="color:#6BCB77">Product Mgr</h4>
+        <p style="color:#A0E8A0">Metrics, roadmap, user needs</p>
+      </div>
+      <div class="p-card" style="background:#2A1B4A">
+        <div class="p-av" style="background:#4a2d7a"><i class="ti ti-users" style="color:#B09AFF;font-size:17px" aria-hidden="true"></i></div>
+        <h4 style="color:#B09AFF">HR Manager</h4>
+        <p style="color:#C8BCFF">People, culture, engagement</p>
+      </div>
+      <div class="p-card" style="background:#2D1800">
+        <div class="p-av" style="background:#4d2a00"><i class="ti ti-rocket" style="color:#FFD93D;font-size:17px" aria-hidden="true"></i></div>
+        <h4 style="color:#FFD93D">Founder</h4>
+        <p style="color:#FFE880">Growth, product-market fit, vision</p>
+      </div>
+      <div class="p-card" style="background:#2D0020">
+        <div class="p-av" style="background:#4d003a"><i class="ti ti-speakerphone" style="color:#FF6B9D;font-size:17px" aria-hidden="true"></i></div>
+        <h4 style="color:#FF6B9D">Marketer</h4>
+        <p style="color:#FFB0D0">Campaigns, channels, positioning</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <div class="sec-head"><div class="sec-dot" style="background:#FF6B35"></div><div class="sec-title">Three practical benefits</div></div>
+    <div class="ben-grid">
+      <div class="ben-card" style="background:#2D1B69">
+        <div class="ben-num" style="color:#FFD93D">01</div>
+        <h4 style="color:#fff">More accurate</h4>
+        <p style="color:#C8B8FF">Answers match the mindset and expertise of the role — not a vague average of everything.</p>
+      </div>
+      <div class="ben-card" style="background:#1B3A4B">
+        <div class="ben-num" style="color:#4ECDC4">02</div>
+        <h4 style="color:#fff">Saves time</h4>
+        <p style="color:#A8D8E0">Get expert insight in one shot — no back-and-forth or clarification loops.</p>
+      </div>
+      <div class="ben-card" style="background:#2D1800">
+        <div class="ben-num" style="color:#FF6B35">03</div>
+        <h4 style="color:#fff">Better decisions</h4>
+        <p style="color:#FFD0A8">Clear, concrete advice you can act on immediately — not vague suggestions.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="tip-row">
+    <i class="ti ti-stars tip-icon" aria-hidden="true"></i>
+    <p><strong>Pro tip:</strong> Stack details into the role for even sharper results. Try: <strong>"You are a senior UX designer with 10 years in fintech, working with users aged 50+…"</strong> — the more specific the role, the more expert the answer.</p>
+  </div>
+
+  <div class="footer">
+    <p>ABTalks 60-Day Claude AI Mastery Challenge <span>· Role-Based Prompting · Day Topic</span></p>
+  </div>
+
+</div>
